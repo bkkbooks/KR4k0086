@@ -1,0 +1,216 @@
+canonical_identifier: bkk:krp/KR4k0086/v1
+canonical_location: https://kanripo.org/bkk/KR4k0086/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0086_000.yaml, hash: 'sha256:ea558b912bbf03d119c40ae2719370283072ea3616cd118e5f648db817d26467'}
+  - {seq: 1, filename: KR4k0086_001.yaml, hash: 'sha256:82bc7d46b95e43b327bfb25e8c7d5f4d2e4a83de9dfbefe1661bcce398ee28c6'}
+  - {seq: 2, filename: KR4k0086_002.yaml, hash: 'sha256:840daf1902d883de1696369e286bca783ea16872815d152388431b923f6e560f'}
+  - {seq: 3, filename: KR4k0086_003.yaml, hash: 'sha256:10432b5f877db8edf449752f74af8d2a5839b336a47e7bc42affd7d7bd6dd3bb'}
+  - {seq: 4, filename: KR4k0086_004.yaml, hash: 'sha256:af75222539444f33534305a66d41b005776541919bdb684d356fc1c64883d300'}
+  - {seq: 5, filename: KR4k0086_005.yaml, hash: 'sha256:b85b9ca96f3e67b387db6affc1d328a4a19517a2bbc4b56979fbfd13c62f4b76'}
+  - {seq: 6, filename: KR4k0086_006.yaml, hash: 'sha256:d28e8526c24ca41112b0a81aca8688f602e8781849df01034a8a372d7044027b'}
+  - {seq: 7, filename: KR4k0086_007.yaml, hash: 'sha256:0e1d25377418682e242de808341dfe25e270e70865acb51a70ee49b65fdc4191'}
+  - {seq: 8, filename: KR4k0086_008.yaml, hash: 'sha256:27a9e74c1b0a3c76784cdb40903a818f33b22a3edc8230f08a2db984b4a9aa81'}
+  - {seq: 9, filename: KR4k0086_009.yaml, hash: 'sha256:9356cea572d37c70420d66e1bb13c43b6abea2cc8db1327e34f6974e1949d93d'}
+  - {seq: 10, filename: KR4k0086_010.yaml, hash: 'sha256:25eb4f11ecaa68725056b71ee9e8a6f4bfd9bb037dbd3df57c543257a6d7fc24'}
+  - {seq: 11, filename: KR4k0086_011.yaml, hash: 'sha256:bfb5b38820ab5518465f60ffdcd26305f9fce55f1d40e57190b757f5a8d6e51e'}
+  - {seq: 12, filename: KR4k0086_012.yaml, hash: 'sha256:475e6fc7dfb02d3f22a3bb8de3126785aa5304ab122a26072a0744002c6050d4'}
+  - {seq: 13, filename: KR4k0086_013.yaml, hash: 'sha256:063f6c82eb3119aa563d269509eec152fe5253712e5f5f278fd75602efb67b11'}
+  - {seq: 14, filename: KR4k0086_014.yaml, hash: 'sha256:6ef2ac98e1a35096084727e6ad4f272c098820d5099c675cbcab1dfd52af392b'}
+  - {seq: 15, filename: KR4k0086_015.yaml, hash: 'sha256:4ffbda72f7b0447fedbfda0becbca0d5ebdcea98a4fd7a500a885fe36c01cae0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0086_000.markers.yaml, hash: 'sha256:d6e55cb32746bd88336326dbe4509c18765a2587f8c7ec44b50945be20df73b8'}
+  - {seq: 1, role: markers, filename: assets/KR4k0086_001.markers.yaml, hash: 'sha256:43fbda802efb0c0040f25f5fa7bfe4c609bf6416375d81c883fbec1f08e1c950'}
+  - {seq: 2, role: markers, filename: assets/KR4k0086_002.markers.yaml, hash: 'sha256:83342abce70e81056a3a383226492175b57cc57ccc7e39bcf5a403c682418dc9'}
+  - {seq: 3, role: markers, filename: assets/KR4k0086_003.markers.yaml, hash: 'sha256:19d4bcb5a5c142973f9975f5855563526aa7e65d2945933a333e17418e8ec911'}
+  - {seq: 4, role: markers, filename: assets/KR4k0086_004.markers.yaml, hash: 'sha256:8bf5c8d83b1ec3e4cdbad1752aa9b1159cd53e85a68808bc1d7e34d89066db5c'}
+  - {seq: 5, role: markers, filename: assets/KR4k0086_005.markers.yaml, hash: 'sha256:3725bfa7cb26a480670f08775bae18299406411304d49518601b6a82ba406fb1'}
+  - {seq: 6, role: markers, filename: assets/KR4k0086_006.markers.yaml, hash: 'sha256:6000eab8fb3bd07d26261e9e33d8c77b56734ed442af6957dd33db42a0d0424a'}
+  - {seq: 7, role: markers, filename: assets/KR4k0086_007.markers.yaml, hash: 'sha256:6ea6cd881b33c3e26dcba778aa26cebf525da29e6e3080be69134f3d917b14f6'}
+  - {seq: 8, role: markers, filename: assets/KR4k0086_008.markers.yaml, hash: 'sha256:855e3702df8e41b0abc0a8c3626b961ba1d91a3fe96d04a0daf599d63a30b8c0'}
+  - {seq: 9, role: markers, filename: assets/KR4k0086_009.markers.yaml, hash: 'sha256:4c49f939e2342e2b3e4bb0fb1d0327f7369fdbda5980cd82978eaabc62238bbf'}
+  - {seq: 10, role: markers, filename: assets/KR4k0086_010.markers.yaml, hash: 'sha256:1c6e668a4b9b8107f935569d34a8b3650c1434ea6b4b5fc0df2f332cda1ed046'}
+  - {seq: 11, role: markers, filename: assets/KR4k0086_011.markers.yaml, hash: 'sha256:edab38d253522e0e640d8ed88657f8483642389998b5d35e6862143059e40c64'}
+  - {seq: 12, role: markers, filename: assets/KR4k0086_012.markers.yaml, hash: 'sha256:0d68aaa074f4dfd89fc34166f5d32c4b00983f2d828aaaa1d5bc314bab54848f'}
+  - {seq: 13, role: markers, filename: assets/KR4k0086_013.markers.yaml, hash: 'sha256:293c477aa42fe96232cbc21d4e13da9f02cf80e8c686218e4d835126644a0838'}
+  - {seq: 14, role: markers, filename: assets/KR4k0086_014.markers.yaml, hash: 'sha256:ac3ca8580a202af573ed5144b1cdc2d91ee45711b8265262fbec7eed4270b567'}
+  - {seq: 15, role: markers, filename: assets/KR4k0086_015.markers.yaml, hash: 'sha256:4da611a1d8994223acf3724f8b67856583d43050e1e3450f1a86c808923f312b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0086_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 928
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0086_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 2899
+  label: 第一回論人我當思人即我我即人
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0086_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 2948
+  label: 第二回錢落空身輕浮大海
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0086_kf_003-h.1
+    span:
+    - body
+    - 0
+    - 2921
+  label: 第三回時規被小人作賤
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0086_kf_004-h.1
+    span:
+    - body
+    - 0
+    - 3200
+  label: 第四回坐井觀天得錢便作驕態
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0086_kf_005-h.1
+    span:
+    - body
+    - 0
+    - 2868
+  label: 第五回時伯濟有去無來
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4k0086_kf_006-h.1
+    span:
+    - body
+    - 0
+    - 3160
+  label: 第六回萬笏見柴起意
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4k0086_kf_007-h.1
+    span:
+    - body
+    - 0
+    - 3071
+  label: 第七回化僧飽暖思行浴
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4k0086_kf_008-h.1
+    span:
+    - body
+    - 0
+    - 5970
+  label: 第八回試利場柴主拖威
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4k0086_kf_009-h.1
+    span:
+    - body
+    - 0
+    - 2987
+  label: 第十回掩耳偷鈴不搜自己房幃
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4k0086_kf_010-h.1
+    span:
+    - body
+    - 0
+    - 3147
+  label: 第十一回自汛將軍無藥可治
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4k0086_kf_011-h.1
+    span:
+    - body
+    - 0
+    - 2973
+  label: 第十二回錢愚心虛求佛
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR4k0086_kf_012-h.1
+    span:
+    - body
+    - 0
+    - 2997
+  label: 第十三回時伯濟時運來前後一人名頓改
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR4k0086_kf_013-h.1
+    span:
+    - body
+    - 0
+    - 2838
+  label: 第十四回時伯濟得時便得濟
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR4k0086_kf_014-h.1
+    span:
+    - body
+    - 0
+    - 3250
+  label: 第十五回飛錢原作飛錢用
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR4k0086_kf_015-h.1
+    span:
+    - body
+    - 0
+    - 3208
+  label: 第十六回半世經營無隻字禍因惡積
+  type: section
+  level: 1
+metadata:
+  title: 常言道
+  identifiers:
+    krp: KR4k0086
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0086.xml
+  edition:
+    short: bkk
+hash: sha256:4887f78b095a854a24a9944730b6d78f571c3e9d4fd5e02891b63211a2652ef3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
