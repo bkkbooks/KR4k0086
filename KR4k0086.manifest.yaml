@@ -22,7 +22,7 @@ assets:
   - {seq: 14, filename: KR4k0086_014.yaml, hash: 'sha256:6ef2ac98e1a35096084727e6ad4f272c098820d5099c675cbcab1dfd52af392b'}
   - {seq: 15, filename: KR4k0086_015.yaml, hash: 'sha256:4ffbda72f7b0447fedbfda0becbca0d5ebdcea98a4fd7a500a885fe36c01cae0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4k0086_000.markers.yaml, hash: 'sha256:d6e55cb32746bd88336326dbe4509c18765a2587f8c7ec44b50945be20df73b8'}
+  - {seq: 0, role: markers, filename: assets/KR4k0086_000.markers.yaml, hash: 'sha256:d2cddb9b4fab3660d42ff487613a210f53ec4c7436b5dcbdb0c85188ac7995ea'}
   - {seq: 1, role: markers, filename: assets/KR4k0086_001.markers.yaml, hash: 'sha256:43fbda802efb0c0040f25f5fa7bfe4c609bf6416375d81c883fbec1f08e1c950'}
   - {seq: 2, role: markers, filename: assets/KR4k0086_002.markers.yaml, hash: 'sha256:83342abce70e81056a3a383226492175b57cc57ccc7e39bcf5a403c682418dc9'}
   - {seq: 3, role: markers, filename: assets/KR4k0086_003.markers.yaml, hash: 'sha256:19d4bcb5a5c142973f9975f5855563526aa7e65d2945933a333e17418e8ec911'}
@@ -210,7 +210,7 @@ metadata:
     path: data/tls/KR4k0086.xml
   edition:
     short: bkk
-hash: sha256:4887f78b095a854a24a9944730b6d78f571c3e9d4fd5e02891b63211a2652ef3
+hash: sha256:2b9c79e591c237c6635e86c5347572cee9487056b0c05c1c3477ad8fc784a6fb
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
